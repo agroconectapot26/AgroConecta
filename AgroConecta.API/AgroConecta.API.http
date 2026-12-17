@@ -1,0 +1,6 @@
+@AgroConecta.API_HostAddress = http://localhost:5023
+
+GET {{AgroConecta.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
